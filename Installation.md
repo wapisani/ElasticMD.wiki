@@ -12,7 +12,11 @@ To install ElasticMD you'll need to have a Python 3.7+ install or the ability to
 
 4. Download or clone the ElasticMD repository to the directory of your choice. To download, go to the ElasticMD [homepage](https://github.com/wapisani/ElasticMD). Then click on the green "<> Code" button then select "Download ZIP". ElasticMD will download and then you'll be able to unzip to the directory of your choice.
 
-5. To test if everything is working, open up an anaconda prompt. Change to the directory where ElasticMD is located (but not inside ElasticMD). Run the following command.
+5. Activate the elasticmd conda environment. You will need to do this every time you wish to use ElasticMD.
+
+   `conda activate elasticmd`
+
+6. To test if everything is working, open up an anaconda prompt. Change to the directory where ElasticMD is located (but not inside ElasticMD). Run the following command.
 
    `python -m ElasticMD.gui.shear_analysis_gui`
 
@@ -29,7 +33,7 @@ To install ElasticMD you'll need to have a Python 3.7+ install or the ability to
    ![image](https://github.com/wapisani/ElasticMD/assets/12666869/870fa78e-4ad5-4cc2-b582-0f68a5172871)
 
    
-6. You're all good to start using ElasticMD. Please see "Getting Started".
+7. You're all good to start using ElasticMD. Please see "Getting Started".
 
 
 
