@@ -1,4 +1,4 @@
-To install ElasticMD you'll need to have a Python 3.7+ install or the ability to install Python 3.7+. If you need to install Python, I recommend [Anaconda Python 3.11](https://www.anaconda.com/download#downloads) for most desktop/laptop systems. If you're not a fan of the conda system, you should be able to install everything in a venv, but I have not tested this approach.
+To install ElasticMD you'll need to have a Python 3.7+ install or the ability to install Python 3.7+. If you need to install Python, I recommend [Anaconda Python 3.11](https://www.anaconda.com/download#downloads) for most desktop/laptop systems. If you're not a fan of the conda system, you should be able to install everything in a venv, but I have not tested this approach. If you experience issues during the installation, please seek help from your local Python experts before opening an issue on this repository. 
 
 ### Installing ElasticMD with Anaconda
 1. Install Anaconda and open up an anaconda prompt. Please see the [Conda](https://docs.conda.io/projects/conda/en/latest/index.html) documentation for more information.
