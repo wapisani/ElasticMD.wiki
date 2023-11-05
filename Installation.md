@@ -33,7 +33,7 @@ To install ElasticMD you'll need to have a Python 3.7+ install or the ability to
    ![image](https://github.com/wapisani/ElasticMD/assets/12666869/870fa78e-4ad5-4cc2-b582-0f68a5172871)
 
    
-7. You're all good to start using ElasticMD. Please see "Getting Started".
+7. You're all good to start using ElasticMD. Please see ["Getting Started"](https://github.com/wapisani/ElasticMD/wiki/Getting-Started).
 
 
 
